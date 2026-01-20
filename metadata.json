@@ -1,0 +1,7 @@
+{
+  "description": "AI Influencer Operating System (AI-IOS) - A comprehensive infrastructure for managing digital persona lifecycles, visual/psychological design, asset housing, and multi-platform deployment.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "App"
+}
