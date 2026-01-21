@@ -1,5 +1,5 @@
 import { LogOut } from 'lucide-react'
-import { User } from './AppShell'
+import type { User } from './AppShell'
 
 interface UserMenuProps {
   user: User

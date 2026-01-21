@@ -1,4 +1,4 @@
-import { NavigationItem } from './AppShell'
+import type { NavigationItem } from './AppShell'
 
 interface MainNavProps {
   items: NavigationItem[]
