@@ -1,0 +1,331 @@
+{
+  "_meta": {
+    "models": {
+      "content": "Generated images and videos created for a specific influencer. Represents the visual assets that express the influencer's identity and messaging.",
+      "contentProtocols": "Repeatable content structures like daily posts, weekly themes, or campaign bursts that automatically generate content following predefined rules and patterns."
+    },
+    "relationships": [
+      "Each Content piece belongs to one Influencer",
+      "Content follows patterns defined by Content Protocols",
+      "Content moves through status stages: Draft → Approved → Scheduled → Published"
+    ]
+  },
+  "contentProtocols": [
+    {
+      "id": "protocol-001",
+      "name": "Daily Motivation",
+      "description": "Energizing daily posts to inspire followers to take action",
+      "frequency": "daily",
+      "formatType": "static-image",
+      "contentTheme": "Motivational quotes with action-oriented messaging",
+      "isActive": true,
+      "targetInfluencers": ["inf-001"]
+    },
+    {
+      "id": "protocol-002",
+      "name": "Weekly Style Showcase",
+      "description": "Curated luxury fashion pieces and styling tips",
+      "frequency": "weekly",
+      "formatType": "carousel",
+      "contentTheme": "Luxury fashion curation and editorial commentary",
+      "isActive": true,
+      "targetInfluencers": ["inf-002"]
+    },
+    {
+      "id": "protocol-003",
+      "name": "Tech Tips Tuesday",
+      "description": "Weekly tech tips and gaming content for the community",
+      "frequency": "weekly",
+      "formatType": "reel",
+      "contentTheme": "Tech tutorials and gaming highlights",
+      "isActive": true,
+      "targetInfluencers": ["inf-003"]
+    },
+    {
+      "id": "protocol-004",
+      "name": "Product Launch Campaign",
+      "description": "Coordinated burst of content for new product launches",
+      "frequency": "campaign-burst",
+      "formatType": "mixed",
+      "contentTheme": "Product announcement and feature highlights",
+      "isActive": false,
+      "targetInfluencers": ["inf-001", "inf-004", "inf-006"]
+    },
+    {
+      "id": "protocol-005",
+      "name": "Weekend Travel Stories",
+      "description": "Adventure and travel content highlighting destinations",
+      "frequency": "weekly",
+      "formatType": "tiktok",
+      "contentTheme": "Travel destinations and adventure moments",
+      "isActive": true,
+      "targetInfluencers": ["inf-006"]
+    }
+  ],
+  "content": [
+    {
+      "id": "content-001",
+      "influencerId": "inf-001",
+      "influencerName": "Maya Fierce",
+      "visualUrl": "/assets/content/maya-fierce/workout-motivation-01.jpg",
+      "caption": "Real talk: a year ago I couldn't run a mile without stopping. Now? Just crushed my first half marathon. The difference? Showing up even when I didn't feel like it. Your future self is cheering you on—start today. 💪🔥",
+      "formatType": "static-image",
+      "status": "published",
+      "createdAt": "2026-01-15T09:30:00Z",
+      "scheduledFor": "2026-01-18T06:00:00Z",
+      "publishedAt": "2026-01-18T06:00:15Z",
+      "generationPrompt": "Motivational post about progress and consistency in fitness journey",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-002",
+      "influencerId": "inf-002",
+      "influencerName": "Elara St. James",
+      "visualUrl": "/assets/content/elara-st-james/chanel-vintage-01.jpg",
+      "caption": "Investment pieces transcend trends. This 1994 Chanel blazer has outlasted three economic cycles and countless fast fashion fads. Quality over quantity. Always.",
+      "formatType": "static-image",
+      "status": "published",
+      "createdAt": "2026-01-16T14:20:00Z",
+      "scheduledFor": "2026-01-17T18:00:00Z",
+      "publishedAt": "2026-01-17T18:00:08Z",
+      "generationPrompt": "Luxury fashion post about timeless investment pieces",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-003",
+      "influencerId": "inf-003",
+      "influencerName": "Rico Nova",
+      "visualUrl": "/assets/content/rico-nova/setup-upgrade-01.jpg",
+      "caption": "spent my entire weekend cable managing and honestly? still looks like spaghetti behind the desk lmao. but the RGB is IMMACULATE so that's what counts right? 😂🎮 drop your most questionable setup 'upgrades' i need to feel better",
+      "formatType": "static-image",
+      "status": "approved",
+      "createdAt": "2026-01-19T16:45:00Z",
+      "scheduledFor": "2026-01-20T19:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Relatable gaming setup post with self-deprecating humor",
+      "feedbackHistory": [
+        "Make it more casual and relatable"
+      ]
+    },
+    {
+      "id": "content-004",
+      "influencerId": "inf-004",
+      "influencerName": "Luna Morales",
+      "visualUrl": "/assets/content/luna-morales/skincare-routine-01.jpg",
+      "caption": "Self-care doesn't have to be expensive spa days. My nighttime routine? Drugstore cleanser, moisturizer, and actually remembering to take my makeup off before bed. Small wins, big difference. What's one self-care thing you're proud of? 💕✨",
+      "formatType": "carousel",
+      "status": "scheduled",
+      "createdAt": "2026-01-18T11:00:00Z",
+      "scheduledFor": "2026-01-21T20:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Accessible self-care and skincare routine post",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-005",
+      "influencerId": "inf-001",
+      "influencerName": "Maya Fierce",
+      "visualUrl": "/assets/content/maya-fierce/pre-workout-energy-01.mp4",
+      "caption": "POV: you told yourself you'd skip the gym today but your workout buddy called you out 😅 Let's get it! Who's training with me this morning? 🔥",
+      "formatType": "reel",
+      "status": "draft",
+      "createdAt": "2026-01-20T08:15:00Z",
+      "scheduledFor": null,
+      "publishedAt": null,
+      "generationPrompt": "High-energy pre-workout reel with motivational energy",
+      "feedbackHistory": [
+        "Add more personality and humor",
+        "Make the energy more infectious"
+      ]
+    },
+    {
+      "id": "content-006",
+      "influencerId": "inf-006",
+      "influencerName": "Zara Wilde",
+      "visualUrl": "/assets/content/zara-wilde/patagonia-sunrise-01.jpg",
+      "caption": "Woke up at 4am to catch this sunrise over Torres del Paine and legitimately cried. Sometimes you need a reminder that the world is so much bigger than your inbox and todo list. When's the last time something made you feel truly alive? 🌄✨",
+      "formatType": "static-image",
+      "status": "published",
+      "createdAt": "2026-01-14T05:30:00Z",
+      "scheduledFor": "2026-01-16T08:00:00Z",
+      "publishedAt": "2026-01-16T08:00:22Z",
+      "generationPrompt": "Inspirational travel moment capturing transformative experience",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-007",
+      "influencerId": "inf-005",
+      "influencerName": "Marcus Chen",
+      "visualUrl": "/assets/content/marcus-chen/unit-economics-thread-01.jpg",
+      "caption": "Most founders optimize for growth when they should be optimizing for margin. Revenue vanity, profit sanity. Here's why the best businesses focus on unit economics from day one, not Series B. 🧵",
+      "formatType": "static-image",
+      "status": "published",
+      "createdAt": "2026-01-17T10:00:00Z",
+      "scheduledFor": "2026-01-19T09:00:00Z",
+      "publishedAt": "2026-01-19T09:00:11Z",
+      "generationPrompt": "Business strategy insight about unit economics and profitability",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-008",
+      "influencerId": "inf-003",
+      "influencerName": "Rico Nova",
+      "visualUrl": "/assets/content/rico-nova/game-review-indie-01.mp4",
+      "caption": "okay this indie game absolutely SLAPS and nobody is talking about it?? the vibes, the soundtrack, the story—chef's kiss. full review dropping this week but trust me on this one 🎮✨",
+      "formatType": "tiktok",
+      "status": "approved",
+      "createdAt": "2026-01-20T13:30:00Z",
+      "scheduledFor": "2026-01-21T17:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Enthusiastic indie game discovery and recommendation",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-009",
+      "influencerId": "inf-002",
+      "influencerName": "Elara St. James",
+      "visualUrl": "/assets/content/elara-st-james/paris-fashion-week-01.jpg",
+      "caption": "Observations from Paris Fashion Week: the return of tailoring, the quiet luxury movement continues, and sustainability is finally moving beyond performative gestures. The industry is shifting.",
+      "formatType": "carousel",
+      "status": "draft",
+      "createdAt": "2026-01-20T19:00:00Z",
+      "scheduledFor": null,
+      "publishedAt": null,
+      "generationPrompt": "Fashion industry insights from Paris Fashion Week",
+      "feedbackHistory": [
+        "Make it more editorial and analytical"
+      ]
+    },
+    {
+      "id": "content-010",
+      "influencerId": "inf-004",
+      "influencerName": "Luna Morales",
+      "visualUrl": "/assets/content/luna-morales/makeup-tutorial-natural-01.mp4",
+      "caption": "5-minute everyday makeup that actually takes 5 minutes (no gatekeeping, no 47 products you don't need). Let's keep it real. 💄",
+      "formatType": "reel",
+      "status": "scheduled",
+      "createdAt": "2026-01-19T14:00:00Z",
+      "scheduledFor": "2026-01-22T19:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Quick and accessible everyday makeup tutorial",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-011",
+      "influencerId": "inf-001",
+      "influencerName": "Maya Fierce",
+      "visualUrl": "/assets/content/maya-fierce/rest-day-importance-01.jpg",
+      "caption": "Hot take: rest days are NOT lazy days. Your muscles grow during recovery, not during the workout. Taking today off and it feels just as productive as hitting PRs. Listen to your body. 🧘‍♀️",
+      "formatType": "static-image",
+      "status": "approved",
+      "createdAt": "2026-01-20T10:30:00Z",
+      "scheduledFor": "2026-01-23T10:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Educational post about the importance of rest and recovery",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-012",
+      "influencerId": "inf-006",
+      "influencerName": "Zara Wilde",
+      "visualUrl": "/assets/content/zara-wilde/sustainable-travel-tips-01.mp4",
+      "caption": "Travel doesn't have to wreck the planet. Here's how I minimize my footprint while maximizing the adventure: local stays, slow travel, saying no to single-use plastics. Small changes, big impact. 🌍",
+      "formatType": "tiktok",
+      "status": "draft",
+      "createdAt": "2026-01-20T15:45:00Z",
+      "scheduledFor": null,
+      "publishedAt": null,
+      "generationPrompt": "Sustainable travel tips and responsible tourism practices",
+      "feedbackHistory": [
+        "Add more specific actionable tips",
+        "Make it feel less preachy, more practical"
+      ]
+    },
+    {
+      "id": "content-013",
+      "influencerId": "inf-005",
+      "influencerName": "Marcus Chen",
+      "visualUrl": "/assets/content/marcus-chen/hiring-framework-01.jpg",
+      "caption": "Your first 10 hires will define your company culture more than any mission statement ever will. Here's the framework I use to hire for startups in hypergrowth.",
+      "formatType": "carousel",
+      "status": "draft",
+      "createdAt": "2026-01-20T16:20:00Z",
+      "scheduledFor": null,
+      "publishedAt": null,
+      "generationPrompt": "Hiring strategy and company culture framework for startups",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-014",
+      "influencerId": "inf-003",
+      "influencerName": "Rico Nova",
+      "visualUrl": "/assets/content/rico-nova/keyboard-comparison-01.jpg",
+      "caption": "me: i don't need another mechanical keyboard\nalso me: *checks out with a $200 keeb at 2am*\nin my defense the sound profile is CHEF'S KISS and the thock is unmatched. fight me. ⌨️",
+      "formatType": "static-image",
+      "status": "published",
+      "createdAt": "2026-01-18T21:00:00Z",
+      "scheduledFor": "2026-01-19T20:00:00Z",
+      "publishedAt": "2026-01-19T20:00:19Z",
+      "generationPrompt": "Self-aware post about tech enthusiast spending habits",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-015",
+      "influencerId": "inf-002",
+      "influencerName": "Elara St. James",
+      "visualUrl": "/assets/content/elara-st-james/accessories-edit-01.jpg",
+      "caption": "The art of the accessory edit: one statement piece outperforms ten mediocre ones. Quality, intention, restraint.",
+      "formatType": "static-image",
+      "status": "scheduled",
+      "createdAt": "2026-01-20T12:00:00Z",
+      "scheduledFor": "2026-01-24T18:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Minimalist luxury approach to accessorizing",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-016",
+      "influencerId": "inf-004",
+      "influencerName": "Luna Morales",
+      "visualUrl": "/assets/content/luna-morales/cultural-beauty-heritage-01.jpg",
+      "caption": "Growing up, I was told my features were 'too much.' Now I celebrate them. Beauty standards are BS—your heritage is gorgeous exactly as it is. Tell me what you love about where you come from. 💕",
+      "formatType": "static-image",
+      "status": "approved",
+      "createdAt": "2026-01-19T17:30:00Z",
+      "scheduledFor": "2026-01-25T19:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Personal story about cultural identity and beauty standards",
+      "feedbackHistory": [
+        "Make it more personal and vulnerable"
+      ]
+    },
+    {
+      "id": "content-017",
+      "influencerId": "inf-006",
+      "influencerName": "Zara Wilde",
+      "visualUrl": "/assets/content/zara-wilde/solo-travel-safety-01.mp4",
+      "caption": "Solo travel as a woman: the questions I always get vs the reality. Yes it's safe. Yes it's empowering. No I'm not lonely. Here's what nobody tells you about traveling alone. 🌏",
+      "formatType": "reel",
+      "status": "scheduled",
+      "createdAt": "2026-01-20T11:15:00Z",
+      "scheduledFor": "2026-01-26T10:00:00Z",
+      "publishedAt": null,
+      "generationPrompt": "Solo travel perspective addressing common questions and misconceptions",
+      "feedbackHistory": []
+    },
+    {
+      "id": "content-018",
+      "influencerId": "inf-001",
+      "influencerName": "Maya Fierce",
+      "visualUrl": "/assets/content/maya-fierce/transformation-progress-01.jpg",
+      "caption": "Progress isn't always visible. Sometimes it's hitting the gym when you're exhausted. Sometimes it's choosing the healthy meal when you're stressed. Sometimes it's just showing up. All of it counts. All of it matters. Keep going. 💪✨",
+      "formatType": "static-image",
+      "status": "draft",
+      "createdAt": "2026-01-20T18:00:00Z",
+      "scheduledFor": null,
+      "publishedAt": null,
+      "generationPrompt": "Motivational message about non-scale victories and mental progress",
+      "feedbackHistory": []
+    }
+  ]
+}
